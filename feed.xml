@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
+    <title>Hitarigakushu</title>
+    <link href="https://maikeru-seijaku.github.io/Hitarigakushu/feed.xml" rel="self" />
+    <link href="https://maikeru-seijaku.github.io/Hitarigakushu" />
+    <updated>2026-12-30T23:01:09+02:00</updated>
+    <author>
+        <name>Maikeru-Seijaku</name>
+    </author>
+    <id>https://maikeru-seijaku.github.io/Hitarigakushu</id>
+
+    <entry>
+        <title>The Genesis of ImmersiJLPT (Hitarigakushu · 浸り学習)</title>
+        <author>
+            <name>Maikeru-Seijaku</name>
+        </author>
+        <link href="https://maikeru-seijaku.github.io/Hitarigakushu/immersijl.html"/>
+        <id>https://maikeru-seijaku.github.io/Hitarigakushu/immersijl.html</id>
+
+        <updated>2026-12-30T19:33:05+02:00</updated>
+            <summary type="html">
+                <![CDATA[
+                    Immerse, study Soak in the language.&nbsp;Clear the JLPT.
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                
+  <div  class="gallery-wrapper">
+    <div class="gallery" data-columns="3">
+      <figure class="gallery__item">
+      <a href="https://maikeru-seijaku.github.io/Hitarigakushu/media/posts/1/gallery/3-The-1st-tier-choice-Souiu.png" data-size="1200x1200">
+        <img loading="lazy" src="https://maikeru-seijaku.github.io/Hitarigakushu/media/posts/1/gallery/3-The-1st-tier-choice-Souiu-thumbnail.png" height="720" width="720" alt="" >
+      </a>
+      <figcaption>Immerse, study</figcaption>
+    </figure>
+    </div>
+  </div>
+
+  <p class="align-center">
+    <em><strong>Soak in the language.</strong></em><em><strong>&nbsp;</strong></em><em><strong>Clear the JLPT.</strong></em>
+  </p>
+
+    <h2 id="core-framework-immersion-structured-study" class="align-center">
+      Core Framework: Immersion + Structured Study
+    </h2>
+
+  <p>
+    
+  </p>
+            ]]>
+        </content>
+    </entry>
+</feed>

@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://maikeru-seijaku.github.io/Hitarigakushu/sitemap.xml
